@@ -11,7 +11,7 @@ window.PORTFOLIO = {
   },
   roles: ["Equity Research Analyst", "Risk Analyst", "Tax & Audit Associate"],
   interests: ["Equity research", "Financial analysis", "Accounting", "Taxation & auditing", "Risk & assurance"],
-  about: "I’m Purvanshi, a PGDM Financial Management student at FIIB, New Delhi, and a Bachelor of Commerce graduate from the University of Delhi. My current interests include equity research, risk, taxation and auditing. Through coursework, an individual chatbot prototype, financial dashboard work and a finance internship, I’m learning to connect analysis with careful documentation and transparent assumptions.",
+  about: "I’m Purvanshi, a PGDM Financial Management student at FIIB, New Delhi, and a Bachelor of Commerce graduate from the University of Delhi. My current interests include equity research, risk, taxation and auditing. Through coursework, financial dashboards, market research, company-risk and capital-structure analysis, and a finance internship, I’m learning to connect analysis with careful documentation and transparent assumptions.",
   education: [
     { title: "PGDM, Financial Management", detail: "Fortune Institute of International Business (FIIB) · Batch 2026–2028 · In progress" },
     { title: "Bachelor of Commerce (B.Com.)", detail: "University of Delhi · 2021–2024 · Degree awarded 28 February 2026 · Second Division", certificateTitle: "Bachelor of Commerce degree certificate", certificateFile: "assets/certificates/du-bcom-degree.jpeg" }
@@ -92,10 +92,17 @@ window.PORTFOLIO = {
     { name: "Reconciliation", proof: "JBM internship", href: "#experience" },
     { name: "Invoice verification", proof: "JBM internship", href: "#experience" },
     { name: "Financial documentation", proof: "JBM internship", href: "#experience" },
-    { name: "Chatbot prototyping", proof: "BYJU’S prototype", href: "#project-byju" }
+    { name: "Chatbot prototyping", proof: "BYJU’S prototype", href: "#project-byju" },
+    { name: "Financial statement risk analysis", proof: "Cipla review", href: "#project-cipla-risk" },
+    { name: "Beneish and Benford screening", proof: "Cipla review", href: "#project-cipla-risk" },
+    { name: "Peer comparison", proof: "Cipla and debt market reviews", href: "#project-cipla-risk" },
+    { name: "Mutual fund return and risk analysis", proof: "Four-scheme comparison", href: "#project-mutual-funds" },
+    { name: "Capital structure modeling", proof: "Supershakti review", href: "#project-supershakti-capital" },
+    { name: "WACC and DSCR analysis", proof: "Supershakti review", href: "#project-supershakti-capital" }
   ],
   tools: [
-    { name: "Microsoft Excel", proof: "Debt market analysis workbook", href: "#project-indian-debt" },
+    { name: "Microsoft Excel", proof: "Financial analysis workbooks", href: "#projects" },
+    { name: "Microsoft Word", proof: "Project reports and finance memo", href: "#projects" },
     { name: "ChatGPT", proof: "BYJU’S prototype", href: "#project-byju" }
   ],
   projects: [
@@ -152,6 +159,54 @@ window.PORTFOLIO = {
       ],
       evidenceNote: "FY26 figures are provisional or approximate. The workbook flags several series for checking against original tables. FPI net flows cover all debt, not corporate debt alone; rating data combines AAA and AA+, so an AAA-only share is not established.",
       status: "Financial markets research"
+    },
+    {
+      id: "project-cipla-risk",
+      title: "Cipla — Financial Reporting Risk Review",
+      kind: "Financial Analytics for Managers · Academic analysis",
+      purpose: "Review five years of Cipla’s public financial statements for reporting-risk indicators, with attention to collections, inventory, cash conversion, asset composition and peer context.",
+      process: "I compiled FY2022–FY2026 consolidated figures from annual reports and a market filing, then built ratio trends, Beneish M-Score screens, a Benford first-digit test and a comparison with eight listed pharmaceutical peers.",
+      contribution: "Prepared the source register, five-year analysis, risk screens, peer comparison and written report with a supporting Excel workbook.",
+      outcome: "The report records a medium analyst-assessed risk level as of 26 November 2026. FY26 inventory grew 16.9% against revenue growth of 2.2%; collection days had risen through FY25 and eased slightly in FY26. The M-Scores stayed below the assignment threshold, and the Benford sample did not exceed its stated chi-square cutoff.",
+      headlineMetric: { value: "16.9% vs 2.2%", label: "inventory growth vs revenue growth · FY26", note: "Screening indicator; explanation requires further evidence" },
+      limits: "This is an academic risk screen, not an audit opinion or a finding of manipulation. The analysis uses aggregated public disclosures and cannot verify individual transactions or management intent.",
+      evidence: [
+        { label: "Open the case study", href: "projects/cipla-financial-reporting-risk.html" }
+      ],
+      evidenceNote: "The case study summarizes the submitted report and workbook. The original files are not attached to this public page.",
+      status: "Academic analysis"
+    },
+    {
+      id: "project-mutual-funds",
+      title: "Mutual Fund Scheme Comparison",
+      kind: "Academic research · NAV and risk-return analysis",
+      purpose: "Compare the historical NAV behaviour of four SBI and Nippon India schemes: two large-cap equity funds and two fixed maturity plans.",
+      process: "I organized daily NAV observations from November 2021 through 19 November 2026 in Excel and compared total return, CAGR, annualized volatility and maximum drawdown. The report also separates illustrative large-cap NAV scenarios from observed results.",
+      contribution: "The submitted report and workbook contain the return and risk calculations and written assessment. Individual contribution within the project — [PLACEHOLDER: confirm].",
+      outcome: "The comparison shows larger NAV fluctuations in the two equity schemes than in the fixed maturity plans during the observed period. It also notes that a higher NAV alone does not indicate a better investment and that historical results do not guarantee future returns.",
+      headlineMetric: { value: "4 schemes", label: "two large-cap funds · two fixed maturity plans", note: "NAV observations through 19 November 2026" },
+      limits: "The 2026 period is partial. The submitted data do not include full historical transaction prices, exit loads, exchange prices or complete maturity confirmations. Illustrative 2027 scenarios are not forecasts or guarantees.",
+      evidence: [
+        { label: "Open the case study", href: "projects/mutual-fund-scheme-comparison.html" }
+      ],
+      evidenceNote: "The case study summarizes the submitted report and workbook. The original files are not attached to this public page.",
+      status: "Academic analysis"
+    },
+    {
+      id: "project-supershakti-capital",
+      title: "Supershakti Metaliks — Capital Structure Review",
+      kind: "Corporate finance · Academic model and CFO memo",
+      purpose: "Assess the company’s capital structure and outline a staged funding plan using disclosed financials, debt capacity, cost-of-capital scenarios and maturity considerations.",
+      process: "I organized FY2020–FY2026 standalone actuals, built a WACC grid and a DSCR-based debt-capacity analysis, reviewed peers and rating history, and back-tested a FY21-frozen model. A CFO-style memo translates the model outputs into financing gates.",
+      contribution: "The submitted files contain the capital-structure model and CFO-style financing memo. Individual contribution within the project — [PLACEHOLDER: confirm].",
+      outcome: "The model’s long-run debt-to-equity corridor is 5.0%–11.9%. It estimates an immediate incremental draw ceiling of ₹1,677.39 lakh, bounded by disclosed FY26 drawing-power headroom. The memo treats this as an upper limit, not a borrowing target, and recommends checking verified funding needs first.",
+      headlineMetric: { value: "₹1,677.39 lakh", label: "modelled immediate draw ceiling", note: "Upper bound from disclosed headroom · not a target" },
+      limits: "The model uses a CFADS proxy, five-year equal-principal debt, maintenance capex equal to depreciation, tax on EBIT and no change in working capital. Public information did not provide contractual schedules or a cash-flow forecast. This is academic analysis, not financing advice.",
+      evidence: [
+        { label: "Open the case study", href: "projects/supershakti-capital-structure-review.html" }
+      ],
+      evidenceNote: "The case study summarizes the submitted financing memo and workbook. The original files are not attached to this public page.",
+      status: "Academic analysis"
     }
   ],
   certificates: [

@@ -109,7 +109,7 @@
       return span;
     };
     const glanceItems = [
-      { nodes: [countMetric((data.projects || []).filter((project) => !project.placeholder).length, 0)], label: "featured projects" },
+      { nodes: [countMetric((data.projects || []).filter((project) => !project.placeholder).length, 0)], label: "project case studies" },
       { nodes: [countMetric(internshipCount, 0)], label: "finance internship" },
       { nodes: [countMetric((data.certificates || []).length, 0)], label: "certificate records" }
     ];
@@ -261,6 +261,9 @@
     if (/BYJU/i.test(project.title)) return "Academic";
     if (/dashboard/i.test(project.title)) return "Dashboard";
     if (/debt|market/i.test(project.title)) return "Research";
+    if (/cipla|forensic|reporting risk/i.test(project.title)) return "Risk analysis";
+    if (/mutual fund/i.test(project.title)) return "Investment analysis";
+    if (/supershakti|capital structure/i.test(project.title)) return "Corporate finance";
     return "Project";
   };
   const categoryFilters = ["All", ...new Set((data.projects || []).map(projectCategory))];
@@ -728,6 +731,9 @@
     const byju = findProject(/byju/i);
     const titan = findProject(/titan/i);
     const debt = findProject(/corporate debt/i);
+    const cipla = findProject(/cipla/i);
+    const mutualFunds = findProject(/mutual fund/i);
+    const supershakti = findProject(/supershakti/i);
     if (/^(hi|hello|hey|good morning|good afternoon)\b/.test(q)) {
       return { text: "Hello! I’m Purvanshi’s portfolio guide. Ask about her projects, experience, skills, certificates or contact details." };
     }
@@ -751,13 +757,22 @@
     if (/debt market|corporate bond|fmi project|financial market institution/.test(q) && debt) {
       return { text: debt.title + ". " + debt.purpose + " " + debt.process + " " + debt.outcome + " " + debt.evidenceNote, link: debt.evidence && debt.evidence[0] ? debt.evidence[0].href : "", linkLabel: "Read the project brief" };
     }
+    if (/cipla|forensic|financial reporting risk|beneish|benford/.test(q) && cipla) {
+      return { text: cipla.title + ". " + cipla.purpose + " " + cipla.process + " " + cipla.outcome + " " + cipla.limits, link: cipla.evidence && cipla.evidence[0] ? cipla.evidence[0].href : "", linkLabel: "Read the case study" };
+    }
+    if (/mutual fund|fund scheme|nav comparison/.test(q) && mutualFunds) {
+      return { text: mutualFunds.title + ". " + mutualFunds.purpose + " " + mutualFunds.process + " " + mutualFunds.outcome + " " + mutualFunds.limits, link: mutualFunds.evidence && mutualFunds.evidence[0] ? mutualFunds.evidence[0].href : "", linkLabel: "Read the case study" };
+    }
+    if (/supershakti|capital structure|cfo financing|debt capacity|wacc|dscr/.test(q) && supershakti) {
+      return { text: supershakti.title + ". " + supershakti.purpose + " " + supershakti.process + " " + supershakti.outcome + " " + supershakti.limits, link: supershakti.evidence && supershakti.evidence[0] ? supershakti.evidence[0].href : "", linkLabel: "Read the case study" };
+    }
     if (/project|projects|portfolio work|what has .* built|work samples/.test(q)) {
       const links = projects.map((project) => {
         const item = project.evidence && project.evidence[0];
         return item ? { href: item.href, label: item.label } : null;
       }).filter(Boolean);
       return {
-        text: "The portfolio currently lists " + projects.map((project) => project.title).join(" and ") + ". " + projects.map((project) => project.outcome).join(" "),
+        text: "The portfolio lists " + projects.map((project) => project.title).join(", ") + ". Each project page covers its purpose, process, outcome and limits.",
         links: links
       };
     }
