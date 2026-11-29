@@ -98,7 +98,9 @@ window.PORTFOLIO = {
     { name: "Peer comparison", proof: "Cipla and debt market reviews", href: "#project-cipla-risk" },
     { name: "Mutual fund return and risk analysis", proof: "Four-scheme comparison", href: "#project-mutual-funds" },
     { name: "Capital structure modeling", proof: "Supershakti review", href: "#project-supershakti-capital" },
-    { name: "WACC and DSCR analysis", proof: "Supershakti review", href: "#project-supershakti-capital" }
+    { name: "WACC and DSCR analysis", proof: "Supershakti review", href: "#project-supershakti-capital" },
+    { name: "Exchange-rate scenario analysis", proof: "Retail pricing study", href: "#project-retail-fx" },
+    { name: "Pricing sensitivity analysis", proof: "Retail pricing study", href: "#project-retail-fx" }
   ],
   tools: [
     { name: "Microsoft Excel", proof: "Financial analysis workbooks", href: "#projects" },
@@ -159,6 +161,22 @@ window.PORTFOLIO = {
       ],
       evidenceNote: "FY26 figures are provisional or approximate. The workbook flags several series for checking against original tables. FPI net flows cover all debt, not corporate debt alone; rating data combines AAA and AA+, so an AAA-only share is not established.",
       status: "Financial markets research"
+    },
+    {
+      id: "project-retail-fx",
+      title: "Rupee Depreciation and Retail Pricing",
+      kind: "Individual business economics assignment · Interview and Excel model",
+      purpose: "Explore how a 10% rupee-depreciation scenario could affect the cost of an imported product and a small retailer’s choice between absorbing the increase or passing it on through price.",
+      process: "I interviewed a retailer, translated the reported cost and sales ranges into model inputs, and built an Excel scenario and sensitivity analysis comparing two pricing responses. The public case study anonymizes the business and interviewee.",
+      contribution: "I completed the interview, report, and Excel scenario and sensitivity workbook independently.",
+      outcome: "In the illustrative midpoint case, the imported cost rises by ₹45 per unit. The model estimates monthly product contribution before other expenses at ₹5,737.50 when the increase is absorbed and ₹4,800 when it is passed through. Absorbing the increase is ₹937.50 higher in this scenario.",
+      headlineMetric: { value: "₹937.50", label: "modeled monthly contribution difference · midpoint case", note: "Absorb vs pass through · before other expenses" },
+      limits: "The ₹900 total cost and ₹450 imported portion are hypothetical model inputs, not reported actual costs. The owner’s estimated sales reduction is approximate, not a measured demand curve. The assignment simplifies a 10% rupee decline as a 10% increase in the imported-cost component; results are illustrative and exclude other expenses.",
+      evidence: [
+        { label: "Open the case study", href: "projects/rupee-depreciation-retail-pricing.html" }
+      ],
+      evidenceNote: "Based on my individual assignment report, owner interview and Excel calculations. Original interview notes and workbook are not included in this public case study.",
+      status: "Business economics"
     },
     {
       id: "project-cipla-risk",

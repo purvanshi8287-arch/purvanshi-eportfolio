@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="description" content="An individual interview and Excel scenario analysis of rupee depreciation, imported product costs and retail pricing decisions by Purvanshi.">
+  <title>Rupee Depreciation and Retail Pricing | Purvanshi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="project-pages.css?v=5">
+  <style>
+    .project-skip{position:absolute;left:12px;top:-100px;z-index:20;padding:10px 14px;border-radius:10px;background:var(--accent);color:#fff}
+    .project-skip:focus{top:12px}
+    .fx-table-wrap{overflow-x:auto;margin-top:16px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+    .fx-table{width:100%;min-width:560px;border-collapse:collapse;color:var(--muted);font-size:14px}
+    .fx-table th,.fx-table td{padding:13px 15px;text-align:left;border-bottom:1px solid var(--line)}
+    .fx-table thead th{color:var(--ink);font-size:12px;font-weight:700}
+    .fx-table tbody th{color:var(--ink);font-weight:600}
+    .fx-table tr:last-child th,.fx-table tr:last-child td{border-bottom:0}
+    .fx-chart{display:grid;gap:18px;margin-top:18px}
+    .fx-chart-row{display:grid;grid-template-columns:minmax(132px,190px) 1fr auto;align-items:center;gap:12px;color:var(--muted);font-size:13px}
+    .fx-track{height:13px;overflow:hidden;border-radius:999px;background:var(--surface-raised)}
+    .fx-bar{display:block;width:var(--bar);height:100%;border-radius:inherit;background:linear-gradient(90deg,#1947A3,#7FA6F0)}
+    .fx-chart-row strong{color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+    .fx-caveat{margin-top:14px!important;font-size:13px}
+    @media(max-width:560px){.fx-chart-row{grid-template-columns:1fr auto;gap:8px}.fx-track{grid-column:1/-1;grid-row:2}}
+  </style>
+</head>
+<body>
+  <a class="project-skip" href="#main">Skip to project content</a>
+  <header class="project-topbar">
+    <div class="project-shell project-topbar-inner">
+      <a class="project-back" href="../index.html#projects">← Back to portfolio</a>
+      <a class="project-source" href="../index.html#contact">Contact Purvanshi ↗</a>
+    </div>
+  </header>
+  <main id="main" class="project-shell project-main">
+    <p class="project-eyebrow">Individual business economics assignment · Interview and Excel analysis</p>
+    <h1 class="project-title">Rupee depreciation and <em>retail pricing.</em></h1>
+    <p class="project-intro">An interview-based study of how a weaker rupee could affect the cost of an imported product and a retailer’s pricing choice. I compared absorbing a modeled cost increase with passing it on to customers. The business and interviewee are anonymized here.</p>
+
+    <section class="project-grid" aria-label="Project results">
+      <article class="project-stat"><strong>₹937.50</strong><span>modeled monthly contribution difference in the midpoint scenario, before other expenses</span></article>
+      <article class="project-stat"><strong>₹45</strong><span>modeled increase in imported cost per unit after the assumed currency shock</span></article>
+      <article class="project-stat"><strong>9 cases</strong><span>sales-volume and estimated lost-sales combinations compared in the workbook</span></article>
+    </section>
+
+    <section class="project-panel" aria-labelledby="purpose-title">
+      <h2 id="purpose-title">Purpose and process</h2>
+      <p>I completed the assignment independently, including the retailer interview, written report and Excel workbook. I used the owner’s reported cost and sales ranges to frame the analysis, then modeled two responses: keep the selling price unchanged or increase it by the modeled cost rise. The workbook also tests combinations across the owner’s approximate monthly sales and lost-sales ranges.</p>
+    </section>
+
+    <section class="project-panel" aria-labelledby="scenario-title">
+      <h2 id="scenario-title">What the midpoint scenario shows</h2>
+      <p>The illustrative calculation assumes a ₹900 total product cost, of which ₹450 is imported, a ₹1,200 selling price and 22.5 units sold per month. These are model inputs, not a statement of the retailer’s actual unit economics. A 10% increase applied to the imported portion adds ₹45 per unit, taking modeled total product cost to ₹945.</p>
+      <div class="fx-table-wrap">
+        <table class="fx-table">
+          <thead><tr><th scope="col">Measure</th><th scope="col">Before shock</th><th scope="col">Absorb increase</th><th scope="col">Pass through</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Selling price per unit</th><td>₹1,200</td><td>₹1,200</td><td>₹1,245</td></tr>
+            <tr><th scope="row">Modeled product cost</th><td>₹900</td><td>₹945</td><td>₹945</td></tr>
+            <tr><th scope="row">Units per month</th><td>22.5</td><td>22.5</td><td>16.0</td></tr>
+            <tr><th scope="row">Monthly contribution*</th><td>₹6,750</td><td>₹5,737.50</td><td>₹4,800</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="fx-chart" role="img" aria-label="Modeled monthly contribution: baseline 6,750 rupees, absorb the increase 5,737 rupees and 50 paise, pass through the increase 4,800 rupees">
+        <div class="fx-chart-row"><span>Before the shock</span><div class="fx-track"><span class="fx-bar" style="--bar:100%"></span></div><strong>₹6,750</strong></div>
+        <div class="fx-chart-row"><span>Absorb the increase</span><div class="fx-track"><span class="fx-bar" style="--bar:85%"></span></div><strong>₹5,737.50</strong></div>
+        <div class="fx-chart-row"><span>Pass through the increase</span><div class="fx-track"><span class="fx-bar" style="--bar:71.1%"></span></div><strong>₹4,800</strong></div>
+      </div>
+      <p class="fx-caveat">*Contribution is selling price less the modeled product cost, multiplied by units sold. It excludes rent, salaries, taxes and other operating expenses. In this scenario, absorbing the increase produces ₹937.50 more monthly contribution than passing it through.</p>
+    </section>
+
+    <section class="project-panel" aria-labelledby="learning-title">
+      <h2 id="learning-title">Concepts applied</h2>
+      <ul>
+        <li>Separated imported and domestic cost components to show how exchange-rate exposure affects total unit cost.</li>
+        <li>Compared cost absorption with price pass-through, including a possible volume response.</li>
+        <li>Used a nine-case sensitivity table to see whether the result held across the owner’s estimated sales and lost-sales ranges.</li>
+        <li>Considered domestic sourcing as a longer-term alternative to reduce exposure to imported costs.</li>
+      </ul>
+    </section>
+
+    <section class="project-panel" aria-labelledby="limits-title">
+      <h2 id="limits-title">Assumptions and limits</h2>
+      <p>The owner described approximate cost, sales and customer-response ranges. The ₹900 total cost and ₹450 imported portion are a hypothetical example used in the model, not reported actual costs. The estimated reduction in unit sales is a rough interview response, not an observed demand curve; the implied elasticity is therefore illustrative. The assignment treats a 10% rupee decline as a 10% rise in the imported-cost component, and the calculation excludes other store expenses. This is an academic scenario analysis, not a verified forecast or business recommendation.</p>
+    </section>
+
+    <p class="project-note"><strong>Evidence:</strong> my individual assignment report, interview notes and Excel calculation workbook. This public summary omits the retailer’s name and address; source files containing interview details are not included.</p>
+  </main>
+  <footer class="project-shell project-footer">© 2026 Purvanshi · <a href="../index.html#projects">Return to the portfolio projects</a></footer>
+</body>
+</html>

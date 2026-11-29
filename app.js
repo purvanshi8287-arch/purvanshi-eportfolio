@@ -261,6 +261,7 @@
     if (/BYJU/i.test(project.title)) return "Academic";
     if (/dashboard/i.test(project.title)) return "Dashboard";
     if (/debt|market/i.test(project.title)) return "Research";
+    if (/rupee|exchange-rate|retail pricing/i.test(project.title)) return "Business economics";
     if (/cipla|forensic|reporting risk/i.test(project.title)) return "Risk analysis";
     if (/mutual fund/i.test(project.title)) return "Investment analysis";
     if (/supershakti|capital structure/i.test(project.title)) return "Corporate finance";
