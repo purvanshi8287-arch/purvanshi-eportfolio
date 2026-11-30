@@ -229,6 +229,45 @@ window.PORTFOLIO = {
   ],
   certificates: [
     {
+      title: "Complete Guide to Power BI for Data Analysts by Microsoft Press",
+      orbitTitle: "Power BI for Data Analysts",
+      issuer: "LinkedIn Learning",
+      detail: "Completed November 15, 2026 · Skills listed: Data Analysis, Microsoft Power BI",
+      href: "https://www.linkedin.com/learning/certificates/614539f2fa42f18afff8c17360249b00bc7bb960b4fe1a2aaa934b0b5122beba?trk=share_certificate",
+      file: "certificates/certificate-power-bi-data-analysts.pdf",
+      verified: true,
+      focus: ["Data Analysis", "Microsoft Power BI"],
+      focusHeading: "Skills listed on certificate",
+      note: "The LinkedIn certificate lists Data Analysis and Microsoft Power BI as skills covered. Course completion records learning, not independent proficiency.",
+      evidenceStatus: "LinkedIn certificate link available"
+    },
+    {
+      title: "Foreign Exchange Fundamentals",
+      orbitTitle: "Foreign Exchange",
+      issuer: "LinkedIn Learning",
+      detail: "Completed November 14, 2026 · Skill listed: Finance · 2.60 CPE credits",
+      href: "https://www.linkedin.com/learning/certificates/1b4adc852fac0ddc145894231ffcb7cef2d90a03f570ab0255d0ca3a70460c97?trk=share_certificate",
+      file: "certificates/certificate-foreign-exchange-fundamentals.pdf",
+      verified: true,
+      focus: ["Finance"],
+      focusHeading: "Skill listed on certificate",
+      note: "The certificate lists Finance as the skill covered and records 2.60 CPE credits. Course completion does not establish independent proficiency.",
+      evidenceStatus: "LinkedIn certificate link available"
+    },
+    {
+      title: "GitHub Essential Training: 1 The Basics",
+      orbitTitle: "GitHub Essentials",
+      issuer: "LinkedIn Learning",
+      detail: "Completed November 9, 2026 · Skill listed: GitHub",
+      href: "https://www.linkedin.com/learning/certificates/441df076c762a587451e2860229503e539cd8dae971dc2637cecc858c4014838?trk=share_certificate",
+      file: "certificates/certificate-github-essential-training.pdf",
+      verified: true,
+      focus: ["GitHub"],
+      focusHeading: "Skill listed on certificate",
+      note: "The LinkedIn certificate lists GitHub as a skill covered. Course completion records learning, not independent proficiency.",
+      evidenceStatus: "LinkedIn certificate link available"
+    },
+    {
       title: "Using the Time Value of Money to Make Financial Decisions",
       orbitTitle: "Time Value of Money",
       issuer: "LinkedIn Learning",
