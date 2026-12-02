@@ -203,6 +203,160 @@ body[data-theme="dark"] .nav-resume span,
 body[data-theme="dark"] .closing-cta .button-copper { color: #FFFFFF !important; }
 body[data-theme="dark"] .project-status { background: var(--section); color: var(--muted); }
 
+/* A consistent, readable type system; the oversized PURVANSHI display stays distinct. */
+:root {
+  --display: "Inter", Arial, sans-serif;
+  --mono: "Inter", Arial, sans-serif;
+}
+
+body { font-family: var(--sans); font-size: 16px; line-height: 1.6; }
+h1, h2, h3, .hero-line, .featured-work-title, .experience-role,
+.experience-content-title, .certificate-slider-title, .intro-copy h2,
+.closing-cta h2 { font-family: var(--sans); }
+.hero-giant-name { font-family: var(--hero-display) !important; }
+
+.brand strong { font-size: 15px; }
+.brand small { font-size: 11px; }
+.main-nav a { font-size: 14px; }
+.nav-resume { font-size: 13px; }
+.menu-toggle { font-size: 14px; }
+
+#main p { font-size: 16px !important; line-height: 1.65; }
+#main li { font-size: 16px !important; line-height: 1.6; }
+#main .section-subtitle,
+#main .about-lead,
+#main .experience-content-intro,
+#main .experience-tasks li,
+#main .experience-note,
+#main .project-limits-note,
+#main .certificate-slider-detail,
+#main .certificate-slider-focus,
+#main .contact-copy > p,
+#main .closing-cta p { font-size: 16px !important; }
+#main .contact-form-note { font-size: 13px !important; }
+
+#main .section-label,
+#main .gallery-kicker,
+#main .about-kicker,
+#main .about-copy-kicker,
+#main .tool-heading,
+#main .experience-kicker,
+#main .experience-content-kicker,
+#main .project-type,
+#main .project-category,
+#main .case-label,
+#main .certificate-issuer,
+#main .contact-card-label,
+#main .hero-about-label,
+#main .hero-scroll-cue,
+#main .hero-stage-coordinates,
+#main .hero-open-to,
+#main .hero-stage-chip,
+#main .hero-interest-block > span,
+#main .intro-eyebrow,
+#main .intro-bottomline { font-size: 13px !important; }
+
+#main .experience-period,
+#main .experience-skill-label,
+#main .experience-skill-tag,
+#main .project-status,
+#main .about-interest,
+#main .role-pill,
+#main .tag,
+#main .hero-about-actions a,
+#main .hero-about-reach,
+#main .experience-record-button,
+#main .experience-certificate-open-link,
+#main .text-link,
+#main .certificate-link,
+#main .certificate-slider-open,
+#main .certificate-slider-autoplay,
+#main .assistant-suggestions button,
+#main .assistant-form button { font-size: 14px !important; }
+
+#main .hero-about-intro,
+#main .hero-about-subline,
+#main .hero-about-reach,
+#main .contact-link,
+#main .skill-evidence-name,
+#main .skill-evidence-link,
+#main .about-profile-link,
+#main .education-copy strong,
+#main .education-copy span,
+#main .experience-organization,
+#main .certificate-slider-status,
+#main .site-footer .section-shell { font-size: 14px !important; }
+
+#main .hero-footer,
+#main .interest-marquee-item,
+#main .hero-proof-item > span,
+#main .hero-proof-footnote,
+#main .about-feature-footer span,
+#main .project-index,
+#main .certificate-index,
+#main .project-metric-label,
+#main .project-metric-note,
+#main .evidence-note,
+#main .portfolio-note,
+#main .media-caption,
+#main .certificate-disclaimer,
+#main .contact-city,
+.intro-copy > p,
+.site-footer .section-shell { font-size: 13px !important; }
+
+#main .contact-form label { font-size: 14px !important; }
+#main .contact-form input,
+#main .contact-form textarea,
+.assistant-form input { font-size: 16px !important; }
+#main .assistant-launcher { font-size: 14px !important; }
+.assistant-hello-bubble,
+.chat-link,
+.intro-skip { font-size: 14px; }
+.guide-preview-question,
+.guide-preview-answer,
+.guide-preview-chips span { font-size: 14px; }
+
+.assistant-title-wrap h2 { font-family: var(--sans); font-size: 16px; }
+.assistant-title-wrap p,
+.chat-message p { font-family: var(--sans); font-size: 15px; line-height: 1.6; }
+.assistant-eyebrow,
+.assistant-privacy { font-size: 12px; }
+.assistant-suggestions button,
+.assistant-form input,
+.assistant-form button { font-family: var(--sans); }
+
+@media (max-width: 1050px) and (min-width: 768px) {
+  .main-nav a { font-size: 13px; }
+  .nav-resume { font-size: 12px; }
+}
+
+@media (max-width: 767px) {
+  .main-nav a { font-size: 14px; }
+  .nav-resume { font-size: 12px; }
+  #main .hero-open-to { font-size: 10px !important; }
+  #main .hero-about-intro { font-size: 15px !important; }
+  #main .hero-about-actions a { font-size: 13px !important; }
+  #main .hero-about-reach { font-size: 13px !important; }
+  #main .hero-interest-block .role-pill,
+  #main .experience-skill-tag,
+  #main .tag,
+  #main .about-interest { font-size: 12px !important; }
+  #main .section-label,
+  #main .gallery-kicker,
+  #main .about-kicker,
+  #main .about-copy-kicker,
+  #main .tool-heading,
+  #main .experience-kicker,
+  #main .experience-content-kicker,
+  #main .project-type,
+  #main .project-category,
+  #main .case-label,
+  #main .certificate-issuer,
+  #main .contact-card-label { font-size: 12px !important; }
+  #main .certificate-slider-detail,
+  #main .certificate-slider-focus { font-size: 14px !important; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; }
 }
