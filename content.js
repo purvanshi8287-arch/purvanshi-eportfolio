@@ -105,6 +105,8 @@ window.PORTFOLIO = {
   tools: [
     { name: "Microsoft Excel", proof: "Financial analysis workbooks", href: "#projects" },
     { name: "Microsoft Word", proof: "Project reports and finance memo", href: "#projects" },
+    { name: "Microsoft PowerPoint" },
+    { name: "Claude AI" },
     { name: "ChatGPT", proof: "BYJU’S prototype", href: "#project-byju" }
   ],
   projects: [
